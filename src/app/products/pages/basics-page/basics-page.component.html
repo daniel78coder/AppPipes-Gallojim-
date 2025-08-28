@@ -1,0 +1,72 @@
+<!-- temas:
+ DatePipe,
+ JsonPipe,
+ KeyValuePipe,
+ SlicePipe,
+ LowercasePipe,
+ UppercasePipe,
+ TitlecasePipe,
+ CustomPipe  -->
+
+
+<p-panel header="Pipes Basicos" class="py-2">
+  <p>Pipes incluidos en Angular Usualmente en el Common Module</p>
+</p-panel>
+<!-- LOS CAMBIOS SON SOLO DE MANERA VISUAL Y NO AFECTA A LA LOGICA  -->
+<div class="grid mt-2">
+  <div class="col-12 md:col-4">
+    <p-card header="Uppercase">
+      {{ nameUppercase | uppercase }}
+    </p-card>
+  </div>
+  <div class="col-12 md:col-4">
+    <p-card header="Lowercase">
+      {{ nameLowcase | lowercase }}
+    </p-card>
+  </div>
+  <div class="col-12 md:col-4">
+    <p-card header="Titlecase">
+      {{ nameTitlecase | titlecase }}
+    </p-card>
+  </div>
+
+
+   <div class="col-12 md:col-6">
+    <p-card header="Titlecase">
+<ol>
+  <li> Fecha  </li>
+  <li> Fecha | date </li>
+  <li> Fecha | date: 'short' </li>
+  <li> Fecha | date: 'long' </li>
+  <li> Fecha | date: 'MMMM' </li>
+  <li> Fecha | date: 'MMMM dd,yyyy'</li>
+</ol>
+<hr>
+<ol>
+  <li>Fecha | date: 'long' : 'GMT-6'</li>
+  <li>Fecha | date: 'long' : 'GMT-4'</li>
+  <li>Fecha | date: 'long' : '' : 'es-HN'</li>
+  <li>Fecha | date: 'long' : '' : 'fr-CA'</li>
+</ol>
+</p-card>
+  </div>
+   <div class="col-12 md:col-6">
+    <p-card header="Titlecase">
+<ol>
+  <li>{{  customDate  }}</li>
+  <li>{{  customDate | date: 'short' }}</li>
+  <li>{{  customDate | date: 'long' }}</li>
+  <li>{{  customDate | date: 'MMMM' }}</li>
+  <li>{{  customDate | date: 'MMMM dd,yyyy' }}</li>
+</ol>
+<hr>
+<ol>
+  <li>{{ customDate | date: 'long' : 'GMT-6' }}</li>
+  <li>{{ customDate | date: 'long' : 'GMT-4' }}</li>
+  <li>{{ customDate | date: 'long' : '' : 'es-HN' }}</li>
+  <li>{{ customDate | date: 'long' : '' : 'fr-CA' }}</li>
+</ol>
+
+    </p-card>
+  </div>
+</div>
